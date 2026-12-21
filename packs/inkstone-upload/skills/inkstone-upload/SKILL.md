@@ -13,23 +13,8 @@ description: อัปโหลดเอกสาร (PDF/DOCX/XLSX/PPTX/TXT/MD)
 
 1. สร้างโฟลเดอร์ `scripts/` ข้าง ๆ ไฟล์ SKILL.md นี้
 2. เขียนไฟล์ `scripts/brain.mjs` ด้วยเนื้อหา**ทั้งหมด**จากบล็อก `## brain.mjs (source)` ด้านล่างสุด (เก็บตรงตัว ห้ามแก้โค้ด)
-3. คัดลอก `package.json` (ด้านล่าง) ไว้ที่ root ของ skill แล้วรัน `npm install` ในโฟลเดอร์ skill (ติดตั้ง unpdf / mammoth / xlsx)
+3. รัน `npm install` ในโฟลเดอร์ skill (มี `package.json` อยู่ข้าง SKILL.md อยู่แล้ว — ติดตั้ง unpdf / mammoth / xlsx สำหรับแปลงไฟล์)
 4. ตรวจ: `node scripts/brain.mjs doctor` — ถ้า nodeEngines ครบ = bootstrap สำเร็จ
-
-## package.json (คัดลอกไปไว้ที่ root ของ skill)
-
-```json
-{
-  "name": "inkstone-upload-skill",
-  "private": true,
-  "type": "module",
-  "dependencies": {
-    "unpdf": "^1.3.2",
-    "mammoth": "^1.11.0",
-    "xlsx": "^0.18.5"
-  }
-}
-```
 
 ## การตั้งค่า (ทำครั้งเดียวต่อเครื่องบอท)
 
