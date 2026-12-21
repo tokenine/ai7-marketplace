@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "inkstone-upload",
+  "version": "1.0.0",
+  "description": "Upload organization documents (PDF/DOCX/XLSX/PPTX/TXT/MD) to an Inkstone knowledge brain such as brain.ai7.work: convert to searchable Markdown, organize into folders with tags, attach the original file, and verify via lexical/hybrid search.",
+  "author": { "name": "Tokenine" },
+  "homepage": "https://brain.ai7.work",
+  "license": "MIT",
+  "keywords": ["inkstone", "brain", "knowledge-base", "documents", "pdf", "docx", "rag", "search", "thai"]
+}
