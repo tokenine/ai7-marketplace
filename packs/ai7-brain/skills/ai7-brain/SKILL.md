@@ -1,9 +1,9 @@
 ---
-name: inkstone-upload
+name: ai7-brain
 description: อัปโหลดเอกสาร (PDF/DOCX/XLSX/PPTX/TXT/MD) ขึ้นคลังความรู้ Inkstone "brain" ขององค์กร (เช่น https://brain.ai7.work) แปลงเป็น Markdown ที่ค้นได้ จัดหมวด (folder) ใส่ tags และแนบไฟล์ต้นฉบับไว้ด้วย เรียกใช้เมื่อผู้ใช้พูดว่า "อัปโหลดขึ้น brain", "เก็บเอกสารนี้ลง inkstone", "เก็บไฟล์นี้เข้าคลังความรู้", "upload to brain" หรือแนบไฟล์มาพร้อมขอให้เก็บเป็นความรู้
 ---
 
-# inkstone-upload — เก็บเอกสารขึ้นคลังความรู้ (Inkstone brain)
+# ai7-brain — เก็บเอกสารขึ้นคลังความรู้ (Inkstone brain)
 
 เปลี่ยนไฟล์เอกสารให้เป็น note ที่ค้นได้ (ผ่าน FTS ไทย/จีน/อังกฤษ) จัดหมวดใน folder ใส่ tags และแนบไฟล์ต้นฉบับไว้ทุกครั้ง
 

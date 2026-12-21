@@ -42,7 +42,7 @@
       "source": "./packs/thaifi-wallet"
     },
     {
-      "name": "inkstone-upload",
+      "name": "ai7-brain",
       "description": "Upload organization documents (PDF/DOCX/XLSX/PPTX) to an Inkstone knowledge brain such as brain.ai7.work: convert to searchable Markdown (Thai/Chinese/English FTS), organize into folders with tags, attach the original file, and verify via lexical/hybrid search. Works over the Inkstone MCP API with an ink_ key.",
       "keywords": [
         "inkstone",
@@ -61,7 +61,7 @@
       "domains": [
         "brain.ai7.work"
       ],
-      "source": "./packs/inkstone-upload"
+      "source": "./packs/ai7-brain"
     }
   ]
 }
